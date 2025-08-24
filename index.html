@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>حصر الدمار في غزة | الرئيسية</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" alt="Logo" width="28" height="28" />
+        <div class="brand-text">
+          <span>حصر الدمار في غزة</span>
+          <small>Gaza Damage Tracker</small>
+        </div>
+      </a>
+      <nav class="links">
+        <a href="index.html">الرئيسية</a>
+        <a href="map.html">الخريطة</a>
+        <a href="reports.html">التقارير</a>
+        <a href="stats.html">الإحصائيات</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+   <section class="hero panel">
+      <h1>أهلاً بك في منصة حصر الدمار</h1>
+      <p>
+        نسعى من خلال هذا المشروع إلى توثيق حجم الدمار في قطاع غزة بشكل تفاعلي،
+        عبر خريطة تُمكّنك من إضافة المواقع المتضررة وإرفاق الصور والتفاصيل.
+        المنصة مصممة لتكون أداة تعليمية وتوعوية تساعد في تقديم صورة أوضح عن الواقع.
+      </p>
+      <div class="toolbar">
+        <a href="map.html" class="btn primary">افتح الخريطة</a>
+        <a href="reports.html" class="btn">استعرض التقارير</a>
+        <a href="stats.html" class="btn">عرض الإحصائيات</a>
+      </div>
+    </section>
+
+    <section class="panel grid grid-3">
+      <div class="stat">
+        <h3>خريطة تفاعلية</h3>
+        <p class="small muted">
+          أضف مواقع الدمار مباشرة على الخريطة مع إمكانية البحث والتصفية.
+        </p>
+      </div>
+      <div class="stat">
+        <img src="assets/icon-report.svg" alt="" width="40" />
+        <h3>تقارير مفصلة</h3>
+        <p class="small muted">
+          أنشئ تقارير تتضمن صورًا ووصفًا للحالة واحفظها محليًا على جهازك.
+        </p>
+      </div>
+      <div class="stat">
+        <img src="assets/icon-stats.svg" alt="" width="40" />
+        <h3>إحصائيات مبسطة</h3>
+        <p class="small muted">
+          عرض سريع لأعداد المواقع المتضررة، الصور المرفقة، والمناطق المختلفة.
+        </p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>لماذا هذا المشروع؟</h2>
+      <p>
+        جاء هذا العمل كجزء من مبادرة طلابية تعليمية تهدف إلى توظيف تقنيات الويب
+        في خدمة قضايا إنسانية. البيانات جميعها تحفظ محليًا على جهازك (لا تُرسل إلى أي خادم)،
+        مما يضمن الخصوصية والأمان.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+<p>© 2025 — حصر الدمار في غزة. كل الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/storage.js"></script>
+  <script>
+    (function () { window.GDT && window.GDT.renderHomeStats && window.GDT.renderHomeStats(); })();
+  </script>
+</body>
+</html>

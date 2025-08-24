@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>تواصل معنا | حصر الدمار في غزة</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" alt="Logo" width="28" height="28" />
+        <div class="brand-text">
+          <span>حصر الدمار في غزة</span>
+          <small>Gaza Damage Tracker</small>
+        </div>
+      </a>
+      <nav class="links">
+        <a href="index.html">الرئيسية</a>
+        <a href="map.html">الخريطة</a>
+        <a href="reports.html">التقارير</a>
+        <a href="stats.html">الإحصائيات</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container grid grid-2">
+    <section class="panel">
+      <h2>أرسل رسالة</h2>
+      <form id="contactForm" class="grid">
+        <label>الاسم<input type="text" name="name" required></label>
+        <label>البريد الإلكتروني<input type="email" name="email" required></label>
+        <label>الرسالة<textarea name="message" rows="6" required></textarea></label>
+        <button class="btn primary" type="submit">إرسال</button>
+      </form>
+      <p id="formMsg" class="muted"></p>
+    </section>
+    <section class="panel">
+      <h2>ملاحظات</h2>
+      <p>هذا نموذج بسيط بدون خادم خلفي. الرسائل تحفظ محليًا على جهازك ويمكنك تصديرها.</p>
+      <div class="toolbar">
+        <button class="btn" id="exportMsgs">تصدير الرسائل</button>
+        <button class="btn danger" id="clearMsgs">حذف جميع الرسائل</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+<p>© 2025 — حصر الدمار في غزة. كل الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
